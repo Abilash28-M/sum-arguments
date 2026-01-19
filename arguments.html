@@ -1,0 +1,19 @@
+<html>
+<body>
+<p>Sum of arguments and Math objects</p>
+<p id="demo"></p>
+
+<script>
+function sumAll(...args) {
+    return args.reduce((a, b) => a + b, 0);
+}
+
+document.getElementById("demo").innerHTML = sumAll(1, 123, 500, 115, 44, 88);
+
+let rad = 45 * Math.PI / 180;
+["Sin", "Cos", "Tan"].forEach((fn, i) => 
+    document.write(`${fn} 45 is: ${Math[fn.toLowerCase()](rad)}<br>`)
+);
+</script>
+</body>
+</html>
